@@ -159,6 +159,12 @@ const STREAMING_PLAYLISTS = {
         subtitle: "Official Persian Playlist 3",
         url: "https://open.spotify.com/album/1bf5y4ZXh4ECxfyXvjvmjD?si=PTrX_TI_QEqE8IOL7a0BuA",
         active: true
+      },
+      {
+        title: "DJ Sorren - Persian Music Playlist vol 4",
+        subtitle: "Official Persian Playlist 4",
+        url: "https://open.spotify.com/album/46CencjAG1KcoWi2TebnV5?si=HJCI4y0rQpSswKuGIs9BGA",
+        active: true
       }
     ],
     appleMusic: [
@@ -178,6 +184,12 @@ const STREAMING_PLAYLISTS = {
         title: "DJ Sorren - Persian Music Playlist vol 3",
         subtitle: "Official Persian Playlist 3",
         url: "https://music.apple.com/ca/album/persian-dance-music-vol3/6824373623",
+        active: true
+      },
+      {
+        title: "DJ Sorren - Persian Music Playlist vol 4",
+        subtitle: "Official Persian Playlist 4",
+        url: "https://music.apple.com/us/album/persian-dance-music-vol4-ep/6853500402",
         active: true
       }
     ],
@@ -199,6 +211,12 @@ const STREAMING_PLAYLISTS = {
         subtitle: "Audio Playlist 3",
         url: "https://music.youtube.com/playlist?list=OLAK5uy_mLnI81XTJ3iA-xEXTgIhEIbeJi09nFv5s&si=k0GaClkzja979U93",
         active: true
+      },
+      {
+        title: "DJ Sorren - Persian Music Playlist vol 4",
+        subtitle: "Audio Playlist 4",
+        url: "https://music.youtube.com/playlist?list=OLAK5uy_lLHLI0_bsl8APVg7pnsjcmri_GOG6DgX4",
+        active: true
       }
     ],
     youtube: [
@@ -219,12 +237,18 @@ const STREAMING_PLAYLISTS = {
         subtitle: "Video Playlist 3",
         url: "https://youtube.com/playlist?list=OLAK5uy_lqxONjiQALoSGZOYxxiQbe0GAjLaot6qw&si=bDoHlQjaSxgRf_If",
         active: true
+      },
+      {
+        title: "DJ Sorren - Persian Music Playlist vol 4",
+        subtitle: "Video Playlist 4",
+        url: "https://youtube.com/playlist?list=OLAK5uy_lVcaY_NR-UGxgw8mgA7hTuYahP3qweOi4&si=WOfmQq-j6nXwMF0E",
+        active: true
       }
     ],
     soundcloud: [
       {
-        title: "DJ Sorren - Persian Music Playlist vol 1",
-        subtitle: "Official Live Playlist 1",
+        title: "DJ Sorren - Persian Music Playlist",
+        subtitle: "Official Live Playlist",
         url: "https://on.soundcloud.com/mQXCHNwulPO45mBmDN",
         embedUrl: "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/pouyan-parsi/sets/persian-music&color=%23c8a96e&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
         active: true
@@ -250,6 +274,12 @@ const STREAMING_PLAYLISTS = {
         subtitle: "Official House Playlist 3",
         url: "https://open.spotify.com/album/4CwyphOMxsRlVvw5Q3HUVo?si=ex2agob0StqERwIIClQNOA",
         active: true
+      },
+      {
+        title: "DJ Sorren - House Music Playlist vol 4",
+        subtitle: "Official House Playlist 4",
+        url: "https://open.spotify.com/album/1JQBXq1OhBpRe9clnqKN2e?si=QchXoKAaRialnno-oow_pA",
+        active: true
       }
     ],
     appleMusic: [
@@ -269,6 +299,12 @@ const STREAMING_PLAYLISTS = {
         title: "DJ Sorren - House Music Playlist vol 3",
         subtitle: "Official House Playlist 3",
         url: "https://music.apple.com/ca/album/house-music-vol3/6825134225",
+        active: true
+      },
+      {
+        title: "DJ Sorren - House Music Playlist vol 4",
+        subtitle: "Official House Playlist 4",
+        url: "https://music.apple.com/us/album/house-music-vol4/6853756475",
         active: true
       }
     ],
@@ -290,6 +326,12 @@ const STREAMING_PLAYLISTS = {
         subtitle: "Audio Playlist 3",
         url: "https://music.youtube.com/playlist?list=OLAK5uy_lIDohM3by-hiCzMWmnGhH0bOQYYqr1Y_8&si=maKceUw4ZlNq919v",
         active: true
+      },
+      {
+        title: "DJ Sorren - House Music Playlist vol 4",
+        subtitle: "Audio Playlist 4",
+        url: "https://music.youtube.com/playlist?list=OLAK5uy_nA8-OVo-hgRBrHgopfVQqmj63cKTv5xo8",
+        active: true
       }
     ],
     youtube: [
@@ -310,12 +352,18 @@ const STREAMING_PLAYLISTS = {
         subtitle: "Video Playlist 3",
         url: "https://youtube.com/playlist?list=OLAK5uy_mFZxbA-tjPub79dMP-C5mJ3cmn7wMnHDU&si=L5DhWjPJY38hIxd1",
         active: true
+      },
+      {
+        title: "DJ Sorren - House Music Playlist vol 4",
+        subtitle: "Video Playlist 4",
+        url: "https://youtube.com/playlist?list=OLAK5uy_lRzRVnLPSsVCs00TPxwgQKuZ8IfY6CGt0&si=NrBNoCEZCg0Mza5-",
+        active: true
       }
     ],
     soundcloud: [
       {
-        title: "DJ Sorren - House Music Playlist vol 1",
-        subtitle: "Official Live Playlist 1",
+        title: "DJ Sorren - House Music Playlist",
+        subtitle: "Official Live Playlist",
         url: "https://on.soundcloud.com/3G2GDk4e2lC5ydwt0k",
         embedUrl: "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/pouyan-parsi/sets/house-music&color=%237eb8d4&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
         active: true
